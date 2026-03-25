@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THIS IS FOR U BABYY 💓</title>
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #3e2723, #5d4037);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+  color: #fff;
+}
+
+.center { text-align: center; }
+.hidden { display: none; }
+
+button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 12px;
+  background: #8d6e63;
+  color: white;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.gift {
+  font-size: 80px;
+  cursor: pointer;
+  animation: bounce 1s infinite;
+}
+
+@keyframes bounce {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.balloons {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 15px;
+  padding: 20px;
+}
+
+.balloon {
+  width: 50px;
+  height: 70px;
+  background: radial-gradient(circle at 30% 30%, #a1887f, #5d4037);
+  border-radius: 50% 50% 45% 45%;
+  position: relative;
+  cursor: pointer;
+}
+
+.balloon::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  width: 2px;
+  height: 20px;
+  background: white;
+  transform: translateX(-50%);
+}
+
+.pop { animation: popAnim 0.3s forwards; }
+
+@keyframes popAnim {
+  0% { transform: scale(1); opacity: 1; }
+  100% { transform: scale(1.5); opacity: 0; }
+}
+
+.card {
+  width: 100%;
+  max-width: 700px;
+  background: rgba(0,0,0,0.4);
+  padding: 25px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+}
+
+img, video {
+  width: 100%;
+  border-radius: 15px;
+  margin-top: 10px;
+}
+
+.form-title {
+  border: 2px solid white;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.bold-center {
+  font-weight: bold;
+  text-align: center;
+}
+
+.text-long {
+  text-align: justify;
+  margin-top: 15px;
+  line-height: 1.8;
+  font-size: 15px;
+}
+</style>
+</head>
+<body>
+
+<!-- STEP 1 -->
+<div id="giftPage" class="center">
+  <div class="gift" onclick="openGift()">🎁</div>
+  <p>THIS IS FOR U BABYY 💓</p>
+</div>
+
+<!-- STEP 2 -->
+<div id="balloonPage" class="hidden center">
+  <p>balon ini buat kamuu 🎈</p>
+  <div class="balloons" id="balloons"></div>
+</div>
+
+<!-- STEP 3 -->
+<div id="textPage" class="hidden center">
+  <h1>🎂 23 🎂</h1>
+  <h2>This is your day 💓</h2>
+  <button onclick="showFinal()">Klik</button>
+</div>
+
+<!-- STEP 4 -->
+<div id="finalPage" class="hidden center">
+  <div class="card">
+
+    <!-- VIDEO -->
+    <video controls>
+      <source src="lagu.mp4" type="video/mp4">
+    </video>
+
+    <!-- FOTO -->
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+      <img src="foto1.jpg">
+      <img src="foto2.jpg">
+      <img src="foto3.jpg">
+      <img src="foto4.jpg">
+    </div>
+
+    <h1 class="form-title">from your favorite boy 💓</h1>
+    <h2 class="bold-center">HALOO SAYANGKUUU 💓</h2>
+    <h3 class="bold-center">SELAMAT ULANG TAHUN SAYANGKUUU 🎉</h3>
+
+    <div class="text-long">
+      selamat memasuki usia 23 tahun sayangkuu 💓💓💓💓
+
+      tanggal 27 maret tepatnyaa hari ini, hari ini bicara bukan cuma tentang bertambahnya usia kamu, tapi tentang bertambahnya cerita, perjuangan, dan semua hal yang sudah kamu lewati sampai sejauh ini. dan aku bersyukur karena akuu bisa hadir jadi sejarah dan perjuangan kamu serta dipilih untuk jadi bagian dari hidup kamu. aku bangga sama apa yang udah kamu capai sampai saat ini.
+
+      aku mauu bilang terima kasih ya sudah hadir di hidup aku. terima kasih sudah jadi seseorang yg begitu penting, yg selalu punya tempat di hati aku. terima kasih untuk semua perhatian, kesabaran, dan kasih sayang yg kamu kasih, bahkan di saat aku masih banyak kurangnya.
+
+      kehadiran kamu bukan hal yg biasa buat aku. kamu adalah alasan aku belajar jadi lebih baik, belajar lebih menghargai, dan belajar mencintai dengan cara yg lebih dewasa.
+
+      di usia kamu yang sekarang, aku berharap kamu selalu diberi kesehatan, ketenangan, dan kebahagiaan dalam setiap langkah kamu. semoga semua impian kamu perlahan tercapai, semua usaha kamu dibalas dengan hasil terbaik, dan kamu selalu dikelilingi hal-hal baik.
+
+      aku berharap semoga aku masih bisa terus ada di setiap perjalanan kamu ke depan. menemani kamu, mendukung kamu, dan jadi seseorang yang bisa kamu andalkan, bukan cuma hari ini, tapi di hari-hari berikutnya.
+
+      terima kasih sudah jadi kamu.
+      dan terima kasih sudah jadi bagian terindah dalam hidup aku.
+
+      aku sayang kamu, hari ini, besok, dan seterusnya.
+      LOVEE U SAYANGGKU 💓💓💓💓💓
+    </div>
+
+  </div>
+</div>
+
+<audio id="popSound">
+  <source src="https://www.soundjay.com/buttons/sounds/button-16.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function openGift() {
+  document.getElementById('giftPage').classList.add('hidden');
+  document.getElementById('balloonPage').classList.remove('hidden');
+  createBalloons();
+}
+
+let popped = 0;
+
+function createBalloons() {
+  const container = document.getElementById('balloons');
+  for(let i=0;i<23;i++){
+    const b = document.createElement('div');
+    b.classList.add('balloon');
+
+    b.onclick = () => {
+      b.classList.add('pop');
+      document.getElementById('popSound').play();
+
+      setTimeout(() => {
+        b.style.visibility = 'hidden';
+      }, 200);
+
+      popped++;
+      if(popped === 23) {
+        setTimeout(() => {
+          document.getElementById('balloonPage').classList.add('hidden');
+          document.getElementById('textPage').classList.remove('hidden');
+        }, 400);
+      }
+    }
+
+    container.appendChild(b);
+  }
+}
+
+function showFinal() {
+  document.getElementById('textPage').classList.add('hidden');
+  document.getElementById('finalPage').classList.remove('hidden');
+}
+</script>
+
+</body>
+</html>
